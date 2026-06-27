@@ -27,7 +27,7 @@ if (x > y){
     
 }*/
 
-let day = 2
+/*let day = 2
 
 switch (day){
     case 1:
@@ -41,9 +41,33 @@ switch (day){
         break
     default :
         console.log("Invald day");
-        
-        
+
+}*/
+
+ /*function add(x, y){
+     return x+y
 }
+let result = add(10, 20)
+console.log(result);*/
+
+
+
+/*let numbers = [1, 2, 3, 4]
+
+for (let i=0; i< numbers.length; i++){
+    console.log(numbers[i]);
+    
+}*/
+
+let customer ={
+    name: "Saman",
+    age: 20,
+    isMarried: false,
+    salary: 25000.0
+}
+
+console.log(customer);
+
 
 
 
